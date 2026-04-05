@@ -1,0 +1,19 @@
+# Variáveis de ambiente
+.env
+
+# LangGraph state e checkpoints
+.langgraph_api/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Ambientes virtuais (caso venha a criar fora do poetry)
+.venv/
+venv/
+env/
+
+# Poetry
+dist/
+build/
